@@ -1,9 +1,59 @@
 :root {
   @mixin light-root {
     /* --mantine-color-body: #ffb867 !important; */
-    --mantine-color-body: #fec88a !important;
+    --mantine-color-body: linear-gradient(
+      180deg,
+      rgba(47, 49, 64, 1) 0%,
+      rgba(26, 26, 38, 1) 100%
+    ) !important;
   }
   @mixin dark-root {
     --mantine-color-body: #333333;
+  }
+}
+
+:root {
+  /* background: #2f3140; */
+  --background: #2b2c38;
+  --foreground: #ededed;
+  background: #2f3140;
+  background:;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  height: 100%;
+}
+
+body {
+  color: var(--foreground);
+  /* background: var(--background); */
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
   }
 }
